@@ -1,8 +1,21 @@
-# Byte-compiled / optimized / DLL files
+# Секреты и окружение
+.env
+
+# Python
+
+*.py[cod]
+
+
+
+# Allure
+allure-results/
+allure-report/
+
 __pycache__/
 *.py[codz]
 *$py.class
 
+.idea/
 # C extensions
 *.so
 
@@ -150,7 +163,7 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
+
 .envrc
 .venv
 env/
